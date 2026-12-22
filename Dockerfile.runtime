@@ -1,7 +1,7 @@
 # Preserve the released app and dependencies while applying a Node/OS patch.
 ARG APP_IMAGE
 FROM ${APP_IMAGE} AS application
-FROM node:24.22.3-bookworm-slim@sha256:dc26ae92c9fb15cf6b1d63e20f0944b2efe0f115b20e00be48fb23fceb061c54
+FROM node:26.15.1-bookworm-slim@sha256:91800df00693b328158b9ed5ed77eb28d63afdba500fed37789eed57dc17e214
 WORKDIR /app
 ENV NODE_ENV=production
 COPY --from=application /app/ /app/
